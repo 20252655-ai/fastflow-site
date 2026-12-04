@@ -1,0 +1,178 @@
+:root {
+  --font-body: 'Manrope', Arial, sans-serif;
+  --font-display: 'Oswald', Impact, sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.top {
+  font-size: 10px;
+  letter-spacing: .14em;
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: .15em;
+}
+
+.nav .links a,
+.nav .nav-links a,
+.nav .nav-side a,
+.nav .bag,
+.nav .bag-open {
+  font-size: clamp(9px, .9vw, 11px);
+  letter-spacing: .035em;
+}
+
+.hero p,
+.section-copy,
+.section-head p,
+.try-cta p,
+.story p,
+.intro p,
+.product p,
+.info p {
+  font-size: clamp(14px, 1.05vw, 16px);
+  line-height: 1.7;
+  letter-spacing: 0;
+}
+
+.cta,
+.add,
+.checkout,
+.full-add,
+.add-one {
+  font-size: 11px;
+  letter-spacing: .055em;
+}
+
+.card-info small {
+  font-size: 10px;
+}
+
+.card-info h2 {
+  font-size: 26px;
+}
+
+.card-info p {
+  font-size: 13px;
+}
+
+.price {
+  font-size: 18px;
+}
+
+.size-row button,
+.sizes button {
+  font-size: 12px;
+}
+
+.countline {
+  font-size: 14px;
+}
+
+.stage-head,
+.model-title {
+  font-size: 10px;
+}
+
+.panel-sub {
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.piece-name {
+  font-size: 12px;
+}
+
+.piece-note,
+.styling {
+  font-size: 10px;
+}
+
+.piece-price {
+  font-size: 16px;
+}
+
+.panel-total {
+  font-size: 11px;
+}
+
+.cart-item,
+.cart-row {
+  font-size: 12px;
+}
+
+.cart-item small,
+.cart-row small {
+  font-size: 10px;
+}
+
+.cart-remove {
+  font-size: 10px;
+  letter-spacing: .02em;
+}
+
+.notice {
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.footer {
+  font-size: 10px;
+  letter-spacing: .08em;
+}
+
+@media (max-width: 700px) {
+  body {
+    font-size: 14px;
+  }
+
+  .intro h1 {
+    font-size: clamp(34px, 9vw, 48px);
+    line-height: .96;
+  }
+
+  .top {
+    font-size: 9px;
+  }
+
+  .nav .links a,
+  .nav .nav-links a,
+  .nav .nav-side a,
+  .nav .bag,
+  .nav .bag-open {
+    font-size: 9px;
+    letter-spacing: 0;
+  }
+
+  .hero p,
+  .section-copy,
+  .section-head p,
+  .try-cta p,
+  .story p,
+  .intro p,
+  .product p,
+  .info p {
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  .footer {
+    font-size: 9px;
+  }
+}
+
+@media (max-width: 370px) {
+  .nav .links a,
+  .nav .nav-links a,
+  .nav .nav-side a,
+  .nav .bag,
+  .nav .bag-open {
+    font-size: 8px;
+  }
+}
